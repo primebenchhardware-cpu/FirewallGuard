@@ -11,6 +11,7 @@
 
 <p align="center">
   <a href="https://github.com/primebenchhardware-cpu/FirewallGuard/releases/latest"><img src="https://img.shields.io/github/v/release/primebenchhardware-cpu/FirewallGuard?label=version&color=ff7a1a" alt="Latest version"></a>
+  <img src="https://img.shields.io/badge/status-beta-ff7a1a" alt="Beta">
   <img src="https://img.shields.io/badge/platform-Windows%2064--bit-0c0c0d" alt="Windows 64-bit">
   <a href="https://github.com/primebenchhardware-cpu/FirewallGuard/releases"><img src="https://img.shields.io/github/downloads/primebenchhardware-cpu/FirewallGuard/total?color=ff7a1a" alt="Downloads"></a>
 </p>
@@ -22,6 +23,9 @@
 </p>
 
 ---
+
+> [!IMPORTANT]
+> **FirewallGuard is in beta.** It works, but you may run into bugs, and things can still change. If something goes wrong, open Settings and choose **Restore original settings**.
 
 ## What it does
 
