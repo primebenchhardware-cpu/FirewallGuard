@@ -17,7 +17,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/primebenchhardware-cpu/FirewallGuard/releases/latest/download/FirewallGuard.exe"><b>⬇ Download for Windows</b></a>
+  <a href="https://github.com/primebenchhardware-cpu/FirewallGuard/releases/latest/download/FirewallGuard-Setup.exe"><b>⬇ Download the installer</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/primebenchhardware-cpu/FirewallGuard/releases/latest/download/FirewallGuard-Portable.exe"><b>Portable version</b></a>
   &nbsp;·&nbsp;
   <a href="https://firewallguard.netlify.app/"><b>Website and live demo</b></a>
 </p>
@@ -36,21 +38,21 @@
 | 📡 **See who is connected** | Live Connections lists the apps using the network right now. Double-click one to block it. |
 | 🔒 **Lockdown** | One switch blocks all internet traffic for every app until you turn it off. |
 | 🛡️ **Block incoming connections** | One switch so nothing can connect to this PC. |
-| 📁 **Share a folder** *(new in 4.0)* | Send a link and an access code. The other PC only needs a web browser. |
+| 📁 **Share a folder** | Send a link and an access code. The other PC only needs a web browser. Cloudflare links work from any network, with no router setup. |
 | ↩️ **Restore original settings** | Removes everything FirewallGuard blocked and puts your firewall back how it was. |
 
 **Simple mode** keeps it to switches and search boxes. **Advanced mode** (in Settings) adds rules by port, protocol, address and direction, plus every rule Windows Firewall already has.
 
 ## Get started
 
-1. Download **[FirewallGuard.exe](https://github.com/primebenchhardware-cpu/FirewallGuard/releases/latest/download/FirewallGuard.exe)** (about 26 MB). It's one file, with nothing to install.
-2. Open it and approve the administrator prompt. Windows only lets administrators change firewall rules.
+1. Download the **[installer](https://github.com/primebenchhardware-cpu/FirewallGuard/releases/latest/download/FirewallGuard-Setup.exe)** (about 17 MB, recommended) or the **[portable version](https://github.com/primebenchhardware-cpu/FirewallGuard/releases/latest/download/FirewallGuard-Portable.exe)** (about 21 MB, nothing to install).
+2. Run it and approve the administrator prompt. Windows only lets administrators change firewall rules.
 3. Make sure Windows Defender Firewall is on. FirewallGuard creates its rules there.
 
 > [!NOTE]
 > The app isn't signed with a publisher certificate yet, so Windows may show **"Windows protected your PC"**. Click **More info**, then **Run anyway**.
 
-**Check your download:** each [release](https://github.com/primebenchhardware-cpu/FirewallGuard/releases) lists the file's SHA-256. In PowerShell, run `Get-FileHash .\FirewallGuard.exe` and compare.
+**Check your download:** each [release](https://github.com/primebenchhardware-cpu/FirewallGuard/releases) lists the file's SHA-256. In PowerShell, run `Get-FileHash .\FirewallGuard-Setup.exe` and compare.
 
 ## Folder sharing: read this first
 
@@ -58,9 +60,10 @@
 > Anyone on the internet who has your link **and** access code can open what you share. Share one folder rather than a whole drive, and turn shares off when you don't need them.
 
 - After 5 wrong codes, that address is locked out for 5 minutes.
-- FirewallGuard opens a port and asks your router to forward it. Some routers and internet providers (CGNAT) don't allow that.
+- Access codes need at least 6 letters or numbers, and 8 for internet shares.
+- **Cloudflare links** work from any network with no router setup and no browser warning. The first time, FirewallGuard downloads Cloudflare's official tool (about 60 MB).
+- **Direct links** open a port on your router instead. Some routers and internet providers (CGNAT) don't allow that, and the other browser warns about the certificate once.
 - Sharing stops when you close the app, unless you turn on **background sharing** in Settings.
-- The other browser warns about the certificate the first time. That's expected for a private share.
 - Folder sharing hasn't had an independent security review yet. Prefer no sharing at all? [Version 1.0.0](https://github.com/primebenchhardware-cpu/FirewallGuard/releases/tag/v1.0.0) has none.
 
 ## Good to know
@@ -86,7 +89,7 @@ Windows system processes can't be blocked by program. Lockdown covers all traffi
 <details>
 <summary><b>How do I uninstall it?</b></summary>
 
-Open Settings and choose **Restore original settings** first. Then delete the file.
+Open Settings and choose **Restore original settings** first. Then uninstall it from Windows Settings → Apps, or for the portable version just delete the file.
 </details>
 
 ## Requirements
