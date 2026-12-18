@@ -35,17 +35,20 @@
 |---|---|
 | 🧱 **Block any app** | Finds your programs in the Start menu, desktop, installed programs and running apps. Switch one on to cut it off. |
 | 🌐 **Block websites and IPs** | Type a site, an IP address or a whole range. It applies to every app on the PC. |
-| 📡 **See who is connected** | Live Connections lists the apps using the network right now. Double-click one to block it. |
+| 📡 **See who is connected** | Live Connections lists the apps using the network right now. Select one to block it. |
+| 📊 **Traffic per app** | Your speed right now, and how much data each app used today or over 7 or 30 days. |
+| 🔔 **Alerts for new programs** | Get told the first time a program goes online, and see which ones were stopped. |
+| 🗂️ **Block a whole folder** | Cut off every program in a folder at once. FirewallGuard keeps watching for new ones. |
 | 🔒 **Lockdown** | One switch blocks all internet traffic for every app until you turn it off. |
 | 🛡️ **Block incoming connections** | One switch so nothing can connect to this PC. |
 | 📁 **Share a folder** | Send a link and an access code. The other PC only needs a web browser. Cloudflare links work from any network, with no router setup. |
 | ↩️ **Restore original settings** | Removes everything FirewallGuard blocked and puts your firewall back how it was. |
 
-**Simple mode** keeps it to switches and search boxes. **Advanced mode** (in Settings) adds rules by port, protocol, address and direction, plus every rule Windows Firewall already has.
+**Simple mode** keeps it to switches and search boxes. **Advanced mode** (in Settings) adds rules by port, protocol, address and direction, every rule Windows Firewall already has, automations, and Network Tools such as custom DNS.
 
 ## Get started
 
-1. Download the **[installer](https://github.com/primebenchhardware-cpu/FirewallGuard/releases/latest/download/FirewallGuard-Setup.exe)** (about 17 MB, recommended) or the **[portable version](https://github.com/primebenchhardware-cpu/FirewallGuard/releases/latest/download/FirewallGuard-Portable.exe)** (about 21 MB, nothing to install).
+1. Download the **[installer](https://github.com/primebenchhardware-cpu/FirewallGuard/releases/latest/download/FirewallGuard-Setup.exe)** (about 20 MB, recommended) or the **[portable version](https://github.com/primebenchhardware-cpu/FirewallGuard/releases/latest/download/FirewallGuard-Portable.exe)** (about 26 MB, nothing to install).
 2. Run it and approve the administrator prompt. Windows only lets administrators change firewall rules.
 3. Make sure Windows Defender Firewall is on. FirewallGuard creates its rules there.
 
@@ -97,6 +100,7 @@ Open Settings and choose **Restore original settings** first. Then uninstall it 
 - 64-bit Windows
 - Administrator rights
 - Windows Defender Firewall turned on
+- Microsoft Edge WebView2, which Windows 11 already has. If it's missing, FirewallGuard opens the download page.
 
 ---
 
